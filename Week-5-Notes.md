@@ -1,1 +1,1 @@
-During this week, we create a git repo and uploaded [hello.sh]{https://github.com/Brandon-Perry358/CSI230-Demo/blob/main/hello.sh} to it
+During this week, we create a git repo and uploaded [hello.sh](https://github.com/Brandon-Perry358/CSI230-Demo/blob/main/hello.sh) to it
